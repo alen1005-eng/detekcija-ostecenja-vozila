@@ -1,0 +1,42 @@
+# --- Podaci (VeHiDe, preuzeti s Kagglea; vidi README) ---
+Dataset/
+
+# --- Težine modela, kontrolne točke i međurezultati (preveliki za GitHub; vidi README) ---
+*.pth
+*.pkl
+last_checkpoint
+events.out.tfevents.*
+coco_instances_results.json
+Istrazivanje/output/
+
+# --- Arhive ---
+*.zip
+*.rar
+
+# --- Razvojne verzije i pomoćne skripte koje nisu dio objavljenog projekta ---
+Aplikacija/Razvoj/
+Istrazivanje/
+Priprema_lokalno/Dataset_test.py
+Priprema_lokalno/Provjera_balansa_klasa.py
+Testiranje_lokalno/Optimizacija_podjela_AB.py
+Testiranje_lokalno/model_*/
+
+# --- Privatni dokumenti i pomoćne datoteke u korijenu projekta ---
+/*.pdf
+/popis.txt
+/GitHub/
+
+# --- Python i razvojno okruženje ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+pytorch.venv/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# --- Sustav ---
+Thumbs.db
+desktop.ini
+.DS_Store

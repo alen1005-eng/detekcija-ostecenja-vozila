@@ -1,0 +1,1100 @@
+{
+  "r50_baseline": {
+    "cijeli testni skup": {
+      "slika": 2324,
+      "prag_0_50": {
+        "Micro_P": 41.21,
+        "Micro_R": 40.03,
+        "Micro_F1": 40.61,
+        "Macro_F1": 46.82,
+        "Br_predikcija": 5863,
+        "po_klasama": {
+          "Ogrebotina": {
+            "P": 35.91,
+            "R": 35.76,
+            "F1": 35.83
+          },
+          "Udubljenje": {
+            "P": 33.26,
+            "R": 29.22,
+            "F1": 31.11
+          },
+          "Puknuce": {
+            "P": 32.44,
+            "R": 29.08,
+            "F1": 30.67
+          },
+          "Razbijeno staklo": {
+            "P": 72.15,
+            "R": 75.06,
+            "F1": 73.58
+          },
+          "Razbijeno svjetlo": {
+            "P": 46.85,
+            "R": 48.69,
+            "F1": 47.75
+          },
+          "Rupa": {
+            "P": 47.1,
+            "R": 46.76,
+            "F1": 46.93
+          },
+          "Nedostaje dio": {
+            "P": 60.25,
+            "R": 63.62,
+            "F1": 61.89
+          }
+        }
+      },
+      "prag_0.6": {
+        "Micro_P": 48.82,
+        "Micro_R": 36.49,
+        "Micro_F1": 41.76,
+        "Macro_F1": 47.99,
+        "Br_predikcija": 4510,
+        "po_klasama": {
+          "Ogrebotina": {
+            "P": 42.3,
+            "R": 31.39,
+            "F1": 36.03
+          },
+          "Udubljenje": {
+            "P": 40.45,
+            "R": 26.13,
+            "F1": 31.75
+          },
+          "Puknuce": {
+            "P": 40.36,
+            "R": 25.44,
+            "F1": 31.21
+          },
+          "Razbijeno staklo": {
+            "P": 77.42,
+            "R": 72.54,
+            "F1": 74.9
+          },
+          "Razbijeno svjetlo": {
+            "P": 54.24,
+            "R": 46.07,
+            "F1": 49.82
+          },
+          "Rupa": {
+            "P": 54.19,
+            "R": 43.41,
+            "F1": 48.2
+          },
+          "Nedostaje dio": {
+            "P": 66.67,
+            "R": 61.61,
+            "F1": 64.04
+          }
+        }
+      }
+    },
+    "bez točnih duplikata": {
+      "slika": 2319,
+      "prag_0_50": {
+        "Micro_P": 41.21,
+        "Micro_R": 40.01,
+        "Micro_F1": 40.6,
+        "Macro_F1": 46.8,
+        "Br_predikcija": 5851,
+        "po_klasama": {
+          "Ogrebotina": {
+            "P": 35.96,
+            "R": 35.77,
+            "F1": 35.86
+          },
+          "Udubljenje": {
+            "P": 33.29,
+            "R": 29.22,
+            "F1": 31.12
+          },
+          "Puknuce": {
+            "P": 32.37,
+            "R": 29.0,
+            "F1": 30.59
+          },
+          "Razbijeno staklo": {
+            "P": 72.02,
+            "R": 74.94,
+            "F1": 73.45
+          },
+          "Razbijeno svjetlo": {
+            "P": 46.74,
+            "R": 48.68,
+            "F1": 47.69
+          },
+          "Rupa": {
+            "P": 47.22,
+            "R": 46.76,
+            "F1": 46.99
+          },
+          "Nedostaje dio": {
+            "P": 60.25,
+            "R": 63.62,
+            "F1": 61.89
+          }
+        }
+      },
+      "prag_0.6": {
+        "Micro_P": 48.79,
+        "Micro_R": 36.46,
+        "Micro_F1": 41.73,
+        "Macro_F1": 47.96,
+        "Br_predikcija": 4503,
+        "po_klasama": {
+          "Ogrebotina": {
+            "P": 42.31,
+            "R": 31.4,
+            "F1": 36.05
+          },
+          "Udubljenje": {
+            "P": 40.45,
+            "R": 26.13,
+            "F1": 31.75
+          },
+          "Puknuce": {
+            "P": 40.26,
+            "R": 25.36,
+            "F1": 31.12
+          },
+          "Razbijeno staklo": {
+            "P": 77.3,
+            "R": 72.41,
+            "F1": 74.77
+          },
+          "Razbijeno svjetlo": {
+            "P": 54.12,
+            "R": 46.05,
+            "F1": 49.76
+          },
+          "Rupa": {
+            "P": 54.19,
+            "R": 43.41,
+            "F1": 48.2
+          },
+          "Nedostaje dio": {
+            "P": 66.67,
+            "R": 61.61,
+            "F1": 64.04
+          }
+        }
+      }
+    },
+    "bez svih parova": {
+      "slika": 2234,
+      "prag_0_50": {
+        "Micro_P": 40.98,
+        "Micro_R": 39.81,
+        "Micro_F1": 40.38,
+        "Macro_F1": 46.54,
+        "Br_predikcija": 5693,
+        "po_klasama": {
+          "Ogrebotina": {
+            "P": 35.98,
+            "R": 35.9,
+            "F1": 35.94
+          },
+          "Udubljenje": {
+            "P": 33.41,
+            "R": 29.21,
+            "F1": 31.17
+          },
+          "Puknuce": {
+            "P": 32.15,
+            "R": 28.77,
+            "F1": 30.36
+          },
+          "Razbijeno staklo": {
+            "P": 71.9,
+            "R": 74.35,
+            "F1": 73.1
+          },
+          "Razbijeno svjetlo": {
+            "P": 46.61,
+            "R": 48.41,
+            "F1": 47.49
+          },
+          "Rupa": {
+            "P": 47.06,
+            "R": 46.94,
+            "F1": 47.0
+          },
+          "Nedostaje dio": {
+            "P": 58.97,
+            "R": 62.62,
+            "F1": 60.74
+          }
+        }
+      },
+      "prag_0.6": {
+        "Micro_P": 48.54,
+        "Micro_R": 36.21,
+        "Micro_F1": 41.47,
+        "Macro_F1": 47.67,
+        "Br_predikcija": 4372,
+        "po_klasama": {
+          "Ogrebotina": {
+            "P": 42.34,
+            "R": 31.42,
+            "F1": 36.08
+          },
+          "Udubljenje": {
+            "P": 40.62,
+            "R": 26.14,
+            "F1": 31.81
+          },
+          "Puknuce": {
+            "P": 40.1,
+            "R": 25.16,
+            "F1": 30.92
+          },
+          "Razbijeno staklo": {
+            "P": 76.97,
+            "R": 71.73,
+            "F1": 74.25
+          },
+          "Razbijeno svjetlo": {
+            "P": 54.18,
+            "R": 45.68,
+            "F1": 49.57
+          },
+          "Rupa": {
+            "P": 53.92,
+            "R": 43.77,
+            "F1": 48.31
+          },
+          "Nedostaje dio": {
+            "P": 65.13,
+            "R": 60.48,
+            "F1": 62.72
+          }
+        }
+      }
+    },
+    "samo slike s parom": {
+      "slika": 90,
+      "prag_0_50": {
+        "Micro_P": 48.82,
+        "Micro_R": 47.7,
+        "Micro_F1": 48.26,
+        "Macro_F1": 52.28,
+        "Br_predikcija": 170,
+        "po_klasama": {
+          "Ogrebotina": {
+            "P": 32.69,
+            "R": 29.82,
+            "F1": 31.19
+          },
+          "Udubljenje": {
+            "P": 28.57,
+            "R": 29.63,
+            "F1": 29.09
+          },
+          "Puknuce": {
+            "P": 45.0,
+            "R": 42.86,
+            "F1": 43.9
+          },
+          "Razbijeno staklo": {
+            "P": 77.78,
+            "R": 93.33,
+            "F1": 84.85
+          },
+          "Razbijeno svjetlo": {
+            "P": 52.63,
+            "R": 55.56,
+            "F1": 54.05
+          },
+          "Rupa": {
+            "P": 50.0,
+            "R": 37.5,
+            "F1": 42.86
+          },
+          "Nedostaje dio": {
+            "P": 81.48,
+            "R": 78.57,
+            "F1": 80.0
+          }
+        }
+      },
+      "prag_0.6": {
+        "Micro_P": 57.97,
+        "Micro_R": 45.98,
+        "Micro_F1": 51.28,
+        "Macro_F1": 53.98,
+        "Br_predikcija": 138,
+        "po_klasama": {
+          "Ogrebotina": {
+            "P": 40.48,
+            "R": 29.82,
+            "F1": 34.34
+          },
+          "Udubljenje": {
+            "P": 35.0,
+            "R": 25.93,
+            "F1": 29.79
+          },
+          "Puknuce": {
+            "P": 50.0,
+            "R": 38.1,
+            "F1": 43.24
+          },
+          "Razbijeno staklo": {
+            "P": 87.5,
+            "R": 93.33,
+            "F1": 90.32
+          },
+          "Razbijeno svjetlo": {
+            "P": 55.56,
+            "R": 55.56,
+            "F1": 55.56
+          },
+          "Rupa": {
+            "P": 100.0,
+            "R": 25.0,
+            "F1": 40.0
+          },
+          "Nedostaje dio": {
+            "P": 91.67,
+            "R": 78.57,
+            "F1": 84.62
+          }
+        }
+      }
+    }
+  },
+  "gn_9x": {
+    "cijeli testni skup": {
+      "slika": 2324,
+      "prag_0_50": {
+        "Micro_P": 45.45,
+        "Micro_R": 36.45,
+        "Micro_F1": 40.46,
+        "Macro_F1": 47.02,
+        "Br_predikcija": 4840,
+        "po_klasama": {
+          "Ogrebotina": {
+            "P": 39.32,
+            "R": 30.0,
+            "F1": 34.03
+          },
+          "Udubljenje": {
+            "P": 37.46,
+            "R": 23.97,
+            "F1": 29.23
+          },
+          "Puknuce": {
+            "P": 35.63,
+            "R": 27.41,
+            "F1": 30.99
+          },
+          "Razbijeno staklo": {
+            "P": 74.08,
+            "R": 71.28,
+            "F1": 72.66
+          },
+          "Razbijeno svjetlo": {
+            "P": 55.34,
+            "R": 49.78,
+            "F1": 52.41
+          },
+          "Rupa": {
+            "P": 49.14,
+            "R": 48.2,
+            "F1": 48.67
+          },
+          "Nedostaje dio": {
+            "P": 60.48,
+            "R": 61.83,
+            "F1": 61.15
+          }
+        }
+      },
+      "prag_0.55": {
+        "Micro_P": 49.38,
+        "Micro_R": 34.7,
+        "Micro_F1": 40.76,
+        "Macro_F1": 47.29,
+        "Br_predikcija": 4241,
+        "po_klasama": {
+          "Ogrebotina": {
+            "P": 43.1,
+            "R": 27.82,
+            "F1": 33.81
+          },
+          "Udubljenje": {
+            "P": 42.86,
+            "R": 23.15,
+            "F1": 30.06
+          },
+          "Puknuce": {
+            "P": 38.06,
+            "R": 24.82,
+            "F1": 30.04
+          },
+          "Razbijeno staklo": {
+            "P": 76.42,
+            "R": 71.03,
+            "F1": 73.63
+          },
+          "Razbijeno svjetlo": {
+            "P": 58.02,
+            "R": 47.38,
+            "F1": 52.16
+          },
+          "Rupa": {
+            "P": 52.28,
+            "R": 46.76,
+            "F1": 49.37
+          },
+          "Nedostaje dio": {
+            "P": 62.84,
+            "R": 61.16,
+            "F1": 61.99
+          }
+        }
+      }
+    },
+    "bez točnih duplikata": {
+      "slika": 2319,
+      "prag_0_50": {
+        "Micro_P": 45.42,
+        "Micro_R": 36.43,
+        "Micro_F1": 40.43,
+        "Macro_F1": 46.99,
+        "Br_predikcija": 4833,
+        "po_klasama": {
+          "Ogrebotina": {
+            "P": 39.31,
+            "R": 30.01,
+            "F1": 34.03
+          },
+          "Udubljenje": {
+            "P": 37.46,
+            "R": 23.97,
+            "F1": 29.23
+          },
+          "Puknuce": {
+            "P": 35.54,
+            "R": 27.34,
+            "F1": 30.9
+          },
+          "Razbijeno staklo": {
+            "P": 73.95,
+            "R": 71.14,
+            "F1": 72.52
+          },
+          "Razbijeno svjetlo": {
+            "P": 55.37,
+            "R": 49.78,
+            "F1": 52.42
+          },
+          "Rupa": {
+            "P": 49.14,
+            "R": 48.2,
+            "F1": 48.67
+          },
+          "Nedostaje dio": {
+            "P": 60.48,
+            "R": 61.83,
+            "F1": 61.15
+          }
+        }
+      },
+      "prag_0.55": {
+        "Micro_P": 49.34,
+        "Micro_R": 34.67,
+        "Micro_F1": 40.72,
+        "Macro_F1": 47.26,
+        "Br_predikcija": 4234,
+        "po_klasama": {
+          "Ogrebotina": {
+            "P": 43.09,
+            "R": 27.82,
+            "F1": 33.81
+          },
+          "Udubljenje": {
+            "P": 42.86,
+            "R": 23.15,
+            "F1": 30.06
+          },
+          "Puknuce": {
+            "P": 37.96,
+            "R": 24.74,
+            "F1": 29.96
+          },
+          "Razbijeno staklo": {
+            "P": 76.29,
+            "R": 70.89,
+            "F1": 73.49
+          },
+          "Razbijeno svjetlo": {
+            "P": 58.06,
+            "R": 47.37,
+            "F1": 52.17
+          },
+          "Rupa": {
+            "P": 52.28,
+            "R": 46.76,
+            "F1": 49.37
+          },
+          "Nedostaje dio": {
+            "P": 62.84,
+            "R": 61.16,
+            "F1": 61.99
+          }
+        }
+      }
+    },
+    "bez svih parova": {
+      "slika": 2234,
+      "prag_0_50": {
+        "Micro_P": 45.31,
+        "Micro_R": 36.26,
+        "Micro_F1": 40.28,
+        "Macro_F1": 46.87,
+        "Br_predikcija": 4690,
+        "po_klasama": {
+          "Ogrebotina": {
+            "P": 39.37,
+            "R": 30.22,
+            "F1": 34.19
+          },
+          "Udubljenje": {
+            "P": 37.29,
+            "R": 23.92,
+            "F1": 29.14
+          },
+          "Puknuce": {
+            "P": 35.65,
+            "R": 27.18,
+            "F1": 30.84
+          },
+          "Razbijeno staklo": {
+            "P": 73.9,
+            "R": 70.42,
+            "F1": 72.12
+          },
+          "Razbijeno svjetlo": {
+            "P": 55.78,
+            "R": 49.32,
+            "F1": 52.35
+          },
+          "Rupa": {
+            "P": 49.13,
+            "R": 48.41,
+            "F1": 48.77
+          },
+          "Nedostaje dio": {
+            "P": 60.19,
+            "R": 61.19,
+            "F1": 60.68
+          }
+        }
+      },
+      "prag_0.55": {
+        "Micro_P": 49.18,
+        "Micro_R": 34.45,
+        "Micro_F1": 40.52,
+        "Macro_F1": 47.1,
+        "Br_predikcija": 4105,
+        "po_klasama": {
+          "Ogrebotina": {
+            "P": 43.1,
+            "R": 27.98,
+            "F1": 33.93
+          },
+          "Udubljenje": {
+            "P": 42.58,
+            "R": 23.07,
+            "F1": 29.92
+          },
+          "Puknuce": {
+            "P": 38.06,
+            "R": 24.52,
+            "F1": 29.83
+          },
+          "Razbijeno staklo": {
+            "P": 76.35,
+            "R": 70.16,
+            "F1": 73.12
+          },
+          "Razbijeno svjetlo": {
+            "P": 58.52,
+            "R": 46.82,
+            "F1": 52.02
+          },
+          "Rupa": {
+            "P": 52.03,
+            "R": 46.94,
+            "F1": 49.36
+          },
+          "Nedostaje dio": {
+            "P": 62.56,
+            "R": 60.48,
+            "F1": 61.5
+          }
+        }
+      }
+    },
+    "samo slike s parom": {
+      "slika": 90,
+      "prag_0_50": {
+        "Micro_P": 50.0,
+        "Micro_R": 43.1,
+        "Micro_F1": 46.3,
+        "Macro_F1": 49.25,
+        "Br_predikcija": 150,
+        "po_klasama": {
+          "Ogrebotina": {
+            "P": 36.36,
+            "R": 21.05,
+            "F1": 26.67
+          },
+          "Udubljenje": {
+            "P": 43.75,
+            "R": 25.93,
+            "F1": 32.56
+          },
+          "Puknuce": {
+            "P": 34.78,
+            "R": 38.1,
+            "F1": 36.36
+          },
+          "Razbijeno staklo": {
+            "P": 77.78,
+            "R": 93.33,
+            "F1": 84.85
+          },
+          "Razbijeno svjetlo": {
+            "P": 47.83,
+            "R": 61.11,
+            "F1": 53.66
+          },
+          "Rupa": {
+            "P": 50.0,
+            "R": 37.5,
+            "F1": 42.86
+          },
+          "Nedostaje dio": {
+            "P": 64.52,
+            "R": 71.43,
+            "F1": 67.8
+          }
+        }
+      },
+      "prag_0.55": {
+        "Micro_P": 55.15,
+        "Micro_R": 43.1,
+        "Micro_F1": 48.39,
+        "Macro_F1": 51.45,
+        "Br_predikcija": 136,
+        "po_klasama": {
+          "Ogrebotina": {
+            "P": 42.86,
+            "R": 21.05,
+            "F1": 28.24
+          },
+          "Udubljenje": {
+            "P": 53.85,
+            "R": 25.93,
+            "F1": 35.0
+          },
+          "Puknuce": {
+            "P": 38.1,
+            "R": 38.1,
+            "F1": 38.1
+          },
+          "Razbijeno staklo": {
+            "P": 77.78,
+            "R": 93.33,
+            "F1": 84.85
+          },
+          "Razbijeno svjetlo": {
+            "P": 50.0,
+            "R": 61.11,
+            "F1": 55.0
+          },
+          "Rupa": {
+            "P": 75.0,
+            "R": 37.5,
+            "F1": 50.0
+          },
+          "Nedostaje dio": {
+            "P": 66.67,
+            "R": 71.43,
+            "F1": 68.97
+          }
+        }
+      }
+    }
+  },
+  "x101": {
+    "cijeli testni skup": {
+      "slika": 2324,
+      "prag_0_50": {
+        "Micro_P": 40.51,
+        "Micro_R": 42.15,
+        "Micro_F1": 41.32,
+        "Macro_F1": 48.83,
+        "Br_predikcija": 6280,
+        "po_klasama": {
+          "Ogrebotina": {
+            "P": 33.31,
+            "R": 37.18,
+            "F1": 35.14
+          },
+          "Udubljenje": {
+            "P": 31.17,
+            "R": 29.22,
+            "F1": 30.16
+          },
+          "Puknuce": {
+            "P": 34.12,
+            "R": 36.14,
+            "F1": 35.1
+          },
+          "Razbijeno staklo": {
+            "P": 74.75,
+            "R": 75.31,
+            "F1": 75.03
+          },
+          "Razbijeno svjetlo": {
+            "P": 54.1,
+            "R": 53.28,
+            "F1": 53.69
+          },
+          "Rupa": {
+            "P": 50.77,
+            "R": 47.48,
+            "F1": 49.07
+          },
+          "Nedostaje dio": {
+            "P": 63.41,
+            "R": 63.84,
+            "F1": 63.63
+          }
+        }
+      },
+      "prag_0.65": {
+        "Micro_P": 49.03,
+        "Micro_R": 38.59,
+        "Micro_F1": 43.19,
+        "Macro_F1": 50.58,
+        "Br_predikcija": 4750,
+        "po_klasama": {
+          "Ogrebotina": {
+            "P": 40.19,
+            "R": 32.98,
+            "F1": 36.23
+          },
+          "Udubljenje": {
+            "P": 39.06,
+            "R": 26.65,
+            "F1": 31.68
+          },
+          "Puknuce": {
+            "P": 42.19,
+            "R": 31.67,
+            "F1": 36.18
+          },
+          "Razbijeno staklo": {
+            "P": 80.28,
+            "R": 72.8,
+            "F1": 76.35
+          },
+          "Razbijeno svjetlo": {
+            "P": 63.91,
+            "R": 50.66,
+            "F1": 56.52
+          },
+          "Rupa": {
+            "P": 59.8,
+            "R": 43.88,
+            "F1": 50.62
+          },
+          "Nedostaje dio": {
+            "P": 72.25,
+            "R": 61.61,
+            "F1": 66.51
+          }
+        }
+      }
+    },
+    "bez točnih duplikata": {
+      "slika": 2319,
+      "prag_0_50": {
+        "Micro_P": 40.51,
+        "Micro_R": 42.13,
+        "Micro_F1": 41.3,
+        "Macro_F1": 48.81,
+        "Br_predikcija": 6268,
+        "po_klasama": {
+          "Ogrebotina": {
+            "P": 33.36,
+            "R": 37.21,
+            "F1": 35.18
+          },
+          "Udubljenje": {
+            "P": 31.21,
+            "R": 29.22,
+            "F1": 30.18
+          },
+          "Puknuce": {
+            "P": 34.05,
+            "R": 36.07,
+            "F1": 35.03
+          },
+          "Razbijeno staklo": {
+            "P": 74.62,
+            "R": 75.19,
+            "F1": 74.91
+          },
+          "Razbijeno svjetlo": {
+            "P": 54.0,
+            "R": 53.29,
+            "F1": 53.64
+          },
+          "Rupa": {
+            "P": 50.77,
+            "R": 47.48,
+            "F1": 49.07
+          },
+          "Nedostaje dio": {
+            "P": 63.41,
+            "R": 63.84,
+            "F1": 63.63
+          }
+        }
+      },
+      "prag_0.65": {
+        "Micro_P": 49.04,
+        "Micro_R": 38.58,
+        "Micro_F1": 43.19,
+        "Macro_F1": 50.56,
+        "Br_predikcija": 4741,
+        "po_klasama": {
+          "Ogrebotina": {
+            "P": 40.28,
+            "R": 33.04,
+            "F1": 36.3
+          },
+          "Udubljenje": {
+            "P": 39.12,
+            "R": 26.65,
+            "F1": 31.7
+          },
+          "Puknuce": {
+            "P": 42.11,
+            "R": 31.6,
+            "F1": 36.1
+          },
+          "Razbijeno staklo": {
+            "P": 80.17,
+            "R": 72.66,
+            "F1": 76.23
+          },
+          "Razbijeno svjetlo": {
+            "P": 63.81,
+            "R": 50.66,
+            "F1": 56.48
+          },
+          "Rupa": {
+            "P": 59.8,
+            "R": 43.88,
+            "F1": 50.62
+          },
+          "Nedostaje dio": {
+            "P": 72.25,
+            "R": 61.61,
+            "F1": 66.51
+          }
+        }
+      }
+    },
+    "bez svih parova": {
+      "slika": 2234,
+      "prag_0_50": {
+        "Micro_P": 40.18,
+        "Micro_R": 41.85,
+        "Micro_F1": 41.0,
+        "Macro_F1": 48.59,
+        "Br_predikcija": 6105,
+        "po_klasama": {
+          "Ogrebotina": {
+            "P": 33.13,
+            "R": 37.24,
+            "F1": 35.06
+          },
+          "Udubljenje": {
+            "P": 30.99,
+            "R": 28.89,
+            "F1": 29.9
+          },
+          "Puknuce": {
+            "P": 33.87,
+            "R": 35.88,
+            "F1": 34.85
+          },
+          "Razbijeno staklo": {
+            "P": 75.07,
+            "R": 74.87,
+            "F1": 74.97
+          },
+          "Razbijeno svjetlo": {
+            "P": 54.1,
+            "R": 52.5,
+            "F1": 53.29
+          },
+          "Rupa": {
+            "P": 50.65,
+            "R": 47.68,
+            "F1": 49.12
+          },
+          "Nedostaje dio": {
+            "P": 62.8,
+            "R": 63.1,
+            "F1": 62.95
+          }
+        }
+      },
+      "prag_0.65": {
+        "Micro_P": 48.66,
+        "Micro_R": 38.29,
+        "Micro_F1": 42.85,
+        "Macro_F1": 50.34,
+        "Br_predikcija": 4612,
+        "po_klasama": {
+          "Ogrebotina": {
+            "P": 39.98,
+            "R": 33.06,
+            "F1": 36.19
+          },
+          "Udubljenje": {
+            "P": 38.85,
+            "R": 26.35,
+            "F1": 31.4
+          },
+          "Puknuce": {
+            "P": 41.78,
+            "R": 31.32,
+            "F1": 35.8
+          },
+          "Razbijeno staklo": {
+            "P": 80.47,
+            "R": 72.25,
+            "F1": 76.14
+          },
+          "Razbijeno svjetlo": {
+            "P": 63.95,
+            "R": 50.0,
+            "F1": 56.12
+          },
+          "Rupa": {
+            "P": 59.74,
+            "R": 44.25,
+            "F1": 50.84
+          },
+          "Nedostaje dio": {
+            "P": 72.03,
+            "R": 60.71,
+            "F1": 65.89
+          }
+        }
+      }
+    },
+    "samo slike s parom": {
+      "slika": 90,
+      "prag_0_50": {
+        "Micro_P": 52.0,
+        "Micro_R": 52.3,
+        "Micro_F1": 52.15,
+        "Macro_F1": 54.59,
+        "Br_predikcija": 175,
+        "po_klasama": {
+          "Ogrebotina": {
+            "P": 43.48,
+            "R": 35.09,
+            "F1": 38.83
+          },
+          "Udubljenje": {
+            "P": 36.67,
+            "R": 40.74,
+            "F1": 38.6
+          },
+          "Puknuce": {
+            "P": 45.45,
+            "R": 47.62,
+            "F1": 46.51
+          },
+          "Razbijeno staklo": {
+            "P": 68.42,
+            "R": 86.67,
+            "F1": 76.47
+          },
+          "Razbijeno svjetlo": {
+            "P": 54.17,
+            "R": 72.22,
+            "F1": 61.9
+          },
+          "Rupa": {
+            "P": 60.0,
+            "R": 37.5,
+            "F1": 46.15
+          },
+          "Nedostaje dio": {
+            "P": 72.41,
+            "R": 75.0,
+            "F1": 73.68
+          }
+        }
+      },
+      "prag_0.65": {
+        "Micro_P": 61.59,
+        "Micro_R": 48.85,
+        "Micro_F1": 54.49,
+        "Macro_F1": 55.59,
+        "Br_predikcija": 138,
+        "po_klasama": {
+          "Ogrebotina": {
+            "P": 53.12,
+            "R": 29.82,
+            "F1": 38.2
+          },
+          "Udubljenje": {
+            "P": 45.45,
+            "R": 37.04,
+            "F1": 40.82
+          },
+          "Puknuce": {
+            "P": 58.82,
+            "R": 47.62,
+            "F1": 52.63
+          },
+          "Razbijeno staklo": {
+            "P": 76.47,
+            "R": 86.67,
+            "F1": 81.25
+          },
+          "Razbijeno svjetlo": {
+            "P": 63.16,
+            "R": 66.67,
+            "F1": 64.86
+          },
+          "Rupa": {
+            "P": 66.67,
+            "R": 25.0,
+            "F1": 36.36
+          },
+          "Nedostaje dio": {
+            "P": 75.0,
+            "R": 75.0,
+            "F1": 75.0
+          }
+        }
+      }
+    }
+  }
+}

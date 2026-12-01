@@ -1,0 +1,26 @@
+# Python 3.10+ (projekt je razvijan i testiran na Windowsu, lokalno s NVIDIA RTX 2060)
+# Verzije odgovaraju okruženju u kojem je projekt razvijen i testiran.
+#
+# Redoslijed instalacije:
+#   1. PyTorch i torchvision (CUDA 12.6):
+#        pip install torch==2.14.0 torchvision==0.29.0 --index-url https://download.pytorch.org/whl/cu126
+#      Bez NVIDIA kartice ili za drugu verziju CUDA: https://pytorch.org/get-started/locally/
+#   2. Ostale biblioteke:
+#        pip install -r requirements.txt
+#   3. Detectron2 iz izvornog repozitorija, na istom commitu kao u razvoju
+#      (nije dostupan kao običan pip paket; na Windowsu trebaju Microsoft C++ Build Tools):
+#        pip install --no-build-isolation "git+https://github.com/facebookresearch/detectron2.git@247691a1c292654867deb35cabb27f18d75a1363"
+
+# Duboko učenje (instalirati prema koraku 1)
+torch==2.14.0
+torchvision==0.29.0
+
+# Obrada slika i podataka
+numpy==2.2.6
+opencv-python==4.11.0.86
+pillow==12.3.0
+pycocotools==2.0.11
+matplotlib==3.10.9
+
+# Web aplikacija
+streamlit==1.65.0

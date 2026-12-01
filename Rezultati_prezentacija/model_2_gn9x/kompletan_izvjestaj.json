@@ -1,0 +1,157 @@
+{
+  "model": "gn_9x",
+  "config": "Misc/scratch_mask_rcnn_R_50_FPN_9x_gn.yaml",
+  "brzina_inferencije": {
+    "gpu_prosjek_s": 0.5247,
+    "gpu_fps": 1.91,
+    "cpu_prosjek_s": 1.98,
+    "cpu_max_s": 2.19
+  },
+  "coco_bbox": {
+    "AP": 21.90286432222311,
+    "AP50": 42.786142372174915,
+    "AP75": 19.192550034596135,
+    "APs": 8.624182326518728,
+    "APm": 16.667634932115202,
+    "APl": 25.194484044854136,
+    "AP-Ogrebotina": 11.5261915123575,
+    "AP-Udubljenje": 8.239982581522188,
+    "AP-Puknuce": 10.26233435784288,
+    "AP-Razbijeno staklo": 46.53656788384918,
+    "AP-Razbijeno svjetlo": 20.396840026405954,
+    "AP-Rupa": 21.138851405621175,
+    "AP-Nedostaje dio": 35.219282487962865
+  },
+  "coco_segm": {
+    "AP": 20.760200573310314,
+    "AP50": 39.42972743336266,
+    "AP75": 19.079421059247085,
+    "APs": 4.498377272229217,
+    "APm": 13.378678982327285,
+    "APl": 25.28668633872139,
+    "AP-Ogrebotina": 7.599406822712407,
+    "AP-Udubljenje": 8.253890251208302,
+    "AP-Puknuce": 7.8193461125008055,
+    "AP-Razbijeno staklo": 44.7296282695321,
+    "AP-Razbijeno svjetlo": 15.292019616135402,
+    "AP-Rupa": 24.818127929387273,
+    "AP-Nedostaje dio": 36.8089850116959
+  },
+  "prf1_ukupno_na_pragu_0_50": {
+    "Micro_Precision": 45.38,
+    "Micro_Recall": 36.59,
+    "Micro_F1": 40.51,
+    "Macro_Precision": 50.08,
+    "Macro_Recall": 44.77,
+    "Macro_F1": 47.03
+  },
+  "prf1_po_klasama": {
+    "Ogrebotina": {
+      "Podrska_GT": 2380,
+      "TP": 717,
+      "FP": 1107,
+      "FN": 1663,
+      "Precision": 39.31,
+      "Recall": 30.13,
+      "F1": 34.11
+    },
+    "Udubljenje": {
+      "Podrska_GT": 972,
+      "TP": 233,
+      "FP": 390,
+      "FN": 739,
+      "Precision": 37.4,
+      "Recall": 23.97,
+      "F1": 29.22
+    },
+    "Puknuce": {
+      "Podrska_GT": 963,
+      "TP": 267,
+      "FP": 478,
+      "FN": 696,
+      "Precision": 35.84,
+      "Recall": 27.73,
+      "F1": 31.26
+    },
+    "Razbijeno staklo": {
+      "Podrska_GT": 397,
+      "TP": 283,
+      "FP": 99,
+      "FN": 114,
+      "Precision": 74.08,
+      "Recall": 71.28,
+      "F1": 72.66
+    },
+    "Razbijeno svjetlo": {
+      "Podrska_GT": 458,
+      "TP": 228,
+      "FP": 184,
+      "FN": 230,
+      "Precision": 55.34,
+      "Recall": 49.78,
+      "F1": 52.41
+    },
+    "Rupa": {
+      "Podrska_GT": 417,
+      "TP": 203,
+      "FP": 219,
+      "FN": 214,
+      "Precision": 48.1,
+      "Recall": 48.68,
+      "F1": 48.39
+    },
+    "Nedostaje dio": {
+      "Podrska_GT": 448,
+      "TP": 277,
+      "FP": 181,
+      "FN": 171,
+      "Precision": 60.48,
+      "Recall": 61.83,
+      "F1": 61.15
+    }
+  },
+  "analiza_pragova": [
+    {
+      "prag": 0.2,
+      "Precision": 22.13,
+      "Recall": 48.62,
+      "F1": 30.42
+    },
+    {
+      "prag": 0.3,
+      "Precision": 30.2,
+      "Recall": 44.42,
+      "F1": 35.96
+    },
+    {
+      "prag": 0.4,
+      "Precision": 37.95,
+      "Recall": 40.8,
+      "F1": 39.32
+    },
+    {
+      "prag": 0.5,
+      "Precision": 45.38,
+      "Recall": 36.59,
+      "F1": 40.51
+    },
+    {
+      "prag": 0.6,
+      "Precision": 53.11,
+      "Recall": 32.56,
+      "F1": 40.37
+    },
+    {
+      "prag": 0.7,
+      "Precision": 61.74,
+      "Recall": 28.32,
+      "F1": 38.83
+    },
+    {
+      "prag": 0.8,
+      "Precision": 70.88,
+      "Recall": 22.5,
+      "F1": 34.16
+    }
+  ]
+}
