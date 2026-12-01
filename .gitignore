@@ -16,10 +16,10 @@ Istrazivanje/output/
 # --- Razvojne verzije i pomoćne skripte koje nisu dio objavljenog projekta ---
 Aplikacija/Razvoj/
 Istrazivanje/
-Priprema_lokalno/Dataset_test.py
-Priprema_lokalno/Provjera_balansa_klasa.py
-Testiranje_lokalno/Optimizacija_podjela_AB.py
-Testiranje_lokalno/model_*/
+Priprema_podataka/Dataset_test.py
+Priprema_podataka/Provjera_balansa_klasa.py
+Testiranje/Optimizacija_podjela_AB.py
+Testiranje/model_*/
 
 # --- Privatni dokumenti i pomoćne datoteke u korijenu projekta ---
 /*.pdf

@@ -1,7 +1,7 @@
 ==========================================================================================
 Model 2 — Mask R-CNN R50-FPN GN 9x: zapis treninga i evaluacije u Colabu
 ==========================================================================================
-Izvor: ispisi ćelija iz Colab bilježnice Treniranje_Colab/02_trening_GN9x.ipynb.
+Izvor: ispisi ćelija iz Colab bilježnice Treniranje/02_trening_GN9x.ipynb.
 Trening je prekinut nakon 30 000. iteracije i nastavljen iz kontrolne točke (model_0029999.pth).
 Bilježnica je spremljena nakon druge sesije, pa ovaj zapis sadrži iteracije 30 000 – 60 000
 (7 h 22 min, 0,88 s po iteraciji). Ispis prve sesije nije sačuvan.

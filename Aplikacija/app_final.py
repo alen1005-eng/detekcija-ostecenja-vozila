@@ -509,7 +509,7 @@ st.markdown(
 if not os.path.exists(model_info["weights"]):
     st.error(
         f"Datoteka težina modela nije pronađena na putanji:\n`{os.path.abspath(model_info['weights'])}`\n\n"
-        "Provjerite da je model u mapi Testiranje_lokalno (putanje su u datoteci `config.py`)."
+        "Provjerite da je model u mapi Testiranje (putanje su u datoteci `config.py`)."
     )
     st.stop()
 

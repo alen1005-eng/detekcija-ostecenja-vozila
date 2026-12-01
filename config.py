@@ -10,15 +10,15 @@ Struktura projekta:
 
     Zavrsni projekt/
     ├── config.py
-    ├── Aplikacija/                Streamlit aplikacija (app_final.py, qa_provjera.py, Spajanje_ostecenja.py)
-    ├── Priprema_lokalno/          konverzija i provjera podataka
-    ├── Treniranje_Colab/          Colab bilježnice za tri treninga
-    ├── Testiranje_lokalno/        evaluacija, optimizacija i težine modela
+    ├── Aplikacija/            Streamlit aplikacija (app_final.py, qa_provjera.py, Spajanje_ostecenja.py)
+    ├── Priprema_podataka/     konverzija i provjera podataka
+    ├── Treniranje/            Colab bilježnice za tri treninga
+    ├── Testiranje/            evaluacija, optimizacija i težine modela
     │   ├── model_1_r50/model_final.pth
     │   ├── model_2_gn9x/model_final.pth
     │   └── model_3_x101/model_final.pth
-    ├── Rezultati_prezentacija/    izvještaji i grafovi evaluacije
-    └── Dataset/                   VeHiDe slike i anotacije (nije u repozitoriju)
+    ├── Rezultati_testiranja/  izvještaji i grafovi evaluacije
+    └── Dataset/               VeHiDe slike i anotacije (nije u repozitoriju)
         ├── Train_Val/, Test/
         ├── 0Train_Val_via_annos.json, 0Test_via_annos.json
         └── coco_train_val.json, coco_test.json
@@ -31,8 +31,8 @@ from pathlib import Path
 # ------------------------------------------------------------------------------
 ROOT = Path(__file__).resolve().parent
 DATA_DIR = Path(os.environ.get("VD_DATA_DIR", ROOT / "Dataset"))
-MODELS_DIR = Path(os.environ.get("VD_MODELS_DIR", ROOT / "Testiranje_lokalno"))
-RESULTS_DIR = ROOT / "Rezultati_prezentacija"
+MODELS_DIR = Path(os.environ.get("VD_MODELS_DIR", ROOT / "Testiranje"))
+RESULTS_DIR = ROOT / "Rezultati_testiranja"
 
 TRAIN_DIR = DATA_DIR / "Train_Val"
 TEST_DIR = DATA_DIR / "Test"

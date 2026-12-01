@@ -1,7 +1,7 @@
 ==========================================================================================
 Model 3 — Mask R-CNN X101-32x8d FPN 3x: zapis treninga
 ==========================================================================================
-Izvor: ispis ćelije za treniranje iz Colab bilježnice Treniranje_Colab/03_trening_X101.ipynb.
+Izvor: ispis ćelije za treniranje iz Colab bilježnice Treniranje/03_trening_X101.ipynb.
 Trening je prekinut nakon 20 000. iteracije i nastavljen iz kontrolne točke (model_0019999.pth).
 Bilježnica je spremljena nakon druge sesije, pa ovaj zapis sadrži iteracije 20 000 – 30 000
 (3 h 45 min, 1,35 s po iteraciji). Ispis prve sesije nije sačuvan.
